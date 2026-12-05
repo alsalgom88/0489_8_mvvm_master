@@ -13,3 +13,18 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Fitxers locals i temporals
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+.env
+.env.local
+.gradle/
+**/build/
+.kotlin/
+*.jks
+*.keystore
+.idea/workspace.xml
+.idea/caches/
